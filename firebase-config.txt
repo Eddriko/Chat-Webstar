@@ -1,0 +1,20 @@
+=== Firebase Konfiguration (anonymisiert) ===
+
+const firebaseConfig = {
+    apiKey: "AIzaSyXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+    authDomain: "mein-chat-projekt-12345.firebaseapp.com",
+    databaseURL: "https://mein-chat-projekt-12345.firebaseio.com",
+    projectId: "mein-chat-projekt-12345",
+    storageBucket: "mein-chat-projekt-12345.appspot.com",
+    messagingSenderId: "123456789012",
+    appId: "1:123456789012:web:abc123def456ghi789jkl012"
+};
+
+=== Erklärungen ===
+- apiKey: Öffentlicher Schlüssel für Client-Zugriff
+- authDomain: Domain für Firebase Authentication
+- databaseURL: URL zur Realtime Database
+- projectId: Eindeutige Projekt-ID
+- storageBucket: Cloud Storage für Dateien
+- messagingSenderId: ID für Cloud Messaging
+- appId: Eindeutige App-Identifikation
